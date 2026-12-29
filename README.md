@@ -1,6 +1,6 @@
 # Sujets de PFE 2027 : IA agentique et métier
 
-Page interactive qui compare 100 sujets de PFE en Tunisie pour un binôme de licence Business Intelligence.
+Page interactive qui compare 104 sujets de PFE en Tunisie pour un binôme de licence Business Intelligence.
 
 **Site :** https://walid2345-ihec.github.io/sujets-pfe-2027/
 
